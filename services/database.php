@@ -1,0 +1,13 @@
+<?php
+    $conn = mysqli_connect(
+        "localhost",
+        "root",
+        "",
+        "user"
+    );
+
+    $create_table =  "CREATE table user(
+            id INT AUTO_INCREMENT PRIMARY KEY,
+            name TEXT,
+            email TEXT
+        )";
