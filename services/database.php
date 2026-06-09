@@ -6,7 +6,7 @@
         "user"
     );
 
-    $create_table =  "CREATE table user(
+    $create_table =  "CREATE table users(
             id INT AUTO_INCREMENT PRIMARY KEY,
             name TEXT,
             email TEXT,

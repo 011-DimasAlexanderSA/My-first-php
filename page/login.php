@@ -11,8 +11,8 @@
         <h1>Login</h1>
         <form class="inputs" method="post" action="/My-first-php/services/auth.php">
             <input type="hidden" name="form_type" value="login" />
-            <input name="nama" placeholder="Nama"/>
-            <input name="password" placeholder="Password" />
+            <input name="nama" type="text" placeholder="Nama"/>
+            <input name="password" type="password" placeholder="Password" />
             <button type="submit">Login</button>
             <div>
                 <p>Didn't have an account?</p>

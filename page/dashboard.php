@@ -43,6 +43,35 @@
         window.location.replace("/My-first-php/page/register.php");
        }
         
+
+       async function changeUserData(){
+        const newname = document.getElementById('newname');
+        const newemail = document.getElementById('newemail');
+
+        const raw_data = await fetch("/My-first-php/services/edit.php",{
+            method : "PUT",
+            headers: {"Content-Type" : 'application/json'},
+            body : JSON.stringify({
+                id : '<?php echo $id; ?>',
+                name : newname.value || '<?php echo $name; ?>',
+                email : newemail.value || '<?php echo $email; ?>'
+            })
+        });
+
+        const data = await raw_data.json();
+
+        newname.value = "";
+        newemail.value = "";
+
+        alert(data.msg);
+        if (!data.success){
+            return 
+        }
+
+        window.location.reload();
+
+
+       }
     </script>
     <ul>
         <li>ID - <?php echo $id ?></li>
@@ -52,8 +81,10 @@
 
     <button onclick="deleteAccount()">delete account</button>
 
-    <form>
-
-    </form>
+    <div>
+        <input id="newname" type="text" placeholder="new name"/>
+        <input id="newemail" type="text" placeholder="new email"/>
+        <button onclick="changeUserData()">save changes</button>
+    </div>
 </body>
 </html>
