@@ -9,5 +9,6 @@
     $create_table =  "CREATE table user(
             id INT AUTO_INCREMENT PRIMARY KEY,
             name TEXT,
-            email TEXT
+            email TEXT,
+            password TEXT
         )";
