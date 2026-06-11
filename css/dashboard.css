@@ -1,0 +1,113 @@
+body {
+    height: 130vh;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(to bottom, #333, #222);
+}
+
+nav {
+    display: flex;
+    padding: 0.5rem;
+    background-image: linear-gradient(to bottom, blue, purple);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    box-shadow: 0px 0px 5px black;
+    align-items: center;
+}
+
+.logout {
+    display: flex;
+    justify-content: end;
+    width: 67rem;
+}
+
+.dashboarduser {
+    margin-top: 4rem;
+    color: lightblue;
+    font-family: cursive;
+    text-align: center;
+    padding: 2rem;
+}
+
+.info {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.inputedit {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.delete{
+    display: flex;
+    text-align: start;
+    flex-direction: column;
+    color: red;
+}
+
+.h1info, .h1edit {
+    text-align: start;
+    margin-bottom: 1rem;
+}
+
+.h1del {
+    text-align: start;
+    margin-bottom: 10px;
+}
+
+.userinfo {
+    text-align: start;
+    margin-left: 5rem;
+}
+
+input {
+    border: none;
+    border-radius: 5px;
+    width: 15rem;
+    height: 2rem;
+}
+
+a {
+    font-weight: bolder;
+    color: white;
+    text-decoration: none;
+    font-family: cursive;
+}
+
+.savebutton {
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bolder;
+    cursor: pointer;
+    width: 8rem;
+    height: 2rem;
+    background-color: blue;
+    color: lightblue;
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.delbutton {
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bolder;
+    cursor: pointer;
+    width: 8rem;
+    height: 2rem;
+    background-color: red;
+    color: lightblue;
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.savebutton:hover {
+    box-shadow: 0px 0px 10px blue;
+}
+
+.delbutton:hover {
+    box-shadow: 0px 0px 10px red;
+}
